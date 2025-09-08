@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "LeetCode Random Solved Picker",
+  "version": "1.0",
+  "description": "Pick a random problem from your solved ones on LeetCode.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
